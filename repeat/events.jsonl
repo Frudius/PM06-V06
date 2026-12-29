@@ -1,0 +1,22 @@
+{"at":"2026-12-29T21:44:40.063144+00:00","kind":"started","detail":{"process":26460}}
+{"at":"2026-12-29T21:44:49.7808014+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=2027-03-09","status":200,"ms":26.2388,"ids":[601]}}
+{"at":"2026-12-29T21:44:53.7197854+00:00","kind":"detected","detail":{"note":"Local training event"}}
+{"at":"2026-12-29T21:44:57.6078577+00:00","kind":"acknowledged","detail":{"note":"Local training event"}}
+{"at":"2026-12-29T21:45:12.3905419+00:00","kind":"request","detail":{"path":"/api/records","query":"","status":200,"ms":0.9344,"ids":[601,602,603]}}
+{"at":"2026-12-29T21:45:12.3944683+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=2027-03-07","status":200,"ms":0.4949,"ids":[]}}
+{"at":"2026-12-29T21:45:12.3966917+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=2027-03-11","status":200,"ms":0.3531,"ids":[601,602,603]}}
+{"at":"2026-12-29T21:45:12.3984217+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=bad","status":400,"ms":0.0248}}
+{"at":"2026-12-29T21:45:12.406925+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=2027-03-09","status":200,"ms":0.3683,"ids":[601]}}
+{"at":"2026-12-29T21:45:22.0447499+00:00","kind":"change_started","detail":{"note":"Local training event"}}
+{"at":"2026-12-29T21:46:41.389506+00:00","kind":"started","detail":{"process":9568}}
+{"at":"2026-12-29T21:46:47.6916517+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=2027-03-09","status":200,"ms":23.5285,"ids":[601,602]}}
+{"at":"2026-12-29T21:46:58.5551422+00:00","kind":"request","detail":{"path":"/api/records","query":"","status":200,"ms":0.6343,"ids":[601,602,603]}}
+{"at":"2026-12-29T21:46:58.5582747+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=2027-03-07","status":200,"ms":0.5618,"ids":[]}}
+{"at":"2026-12-29T21:46:58.5604448+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=2027-03-11","status":200,"ms":0.3411,"ids":[601,602,603]}}
+{"at":"2026-12-29T21:46:58.5623467+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=bad","status":400,"ms":0.0225}}
+{"at":"2026-12-29T21:46:58.5729521+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=2027-03-09","status":200,"ms":0.4258,"ids":[601,602]}}
+{"at":"2026-12-29T21:47:06.7687802+00:00","kind":"restored","detail":{"note":"Local training event"}}
+{"at":"2026-12-29T21:47:08.7694755+00:00","kind":"confirmed","detail":{"note":"Local training event"}}
+{"at":"2026-12-29T21:51:00.7421601+00:00","kind":"started","detail":{"process":7224}}
+{"at":"2026-12-29T21:51:52.9407028+00:00","kind":"request","detail":{"path":"/api/records","query":"","status":200,"ms":1.2411,"ids":[601,602,603]}}
+{"at":"2026-12-29T21:51:58.170963+00:00","kind":"request","detail":{"path":"/api/records","query":"","status":200,"ms":0.6219,"ids":[601,602,603]}}

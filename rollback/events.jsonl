@@ -1,0 +1,31 @@
+{"at":"2026-12-29T15:29:17.6028036+00:00","kind":"started","detail":{"process":7848}}
+{"at":"2026-12-29T15:29:58.0784019+00:00","kind":"request","detail":{"path":"/api/records","query":"","status":200,"ms":73.0253,"ids":[601,602,603]}}
+{"at":"2026-12-29T20:13:51.6975876+00:00","kind":"request","detail":{"path":"/api/records","query":"","status":200,"ms":2.9604,"ids":[601,602,603]}}
+{"at":"2026-12-29T21:23:21.6707194+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=2027-03-09","status":200,"ms":7.9623,"ids":[601]}}
+{"at":"2026-12-29T21:23:29.3616377+00:00","kind":"detected","detail":{"note":"Local training event"}}
+{"at":"2026-12-29T21:23:44.5055849+00:00","kind":"acknowledged","detail":{"note":"Local training event"}}
+{"at":"2026-12-29T21:25:42.755783+00:00","kind":"request","detail":{"path":"/api/records","query":"","status":200,"ms":0.414,"ids":[601,602,603]}}
+{"at":"2026-12-29T21:25:42.7593353+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=2027-03-07","status":200,"ms":0.6028,"ids":[]}}
+{"at":"2026-12-29T21:25:42.7615871+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=2027-03-11","status":200,"ms":0.3521,"ids":[601,602,603]}}
+{"at":"2026-12-29T21:25:42.7634534+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=bad","status":400,"ms":0.0306}}
+{"at":"2026-12-29T21:25:42.7730654+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=2027-03-09","status":200,"ms":0.3407,"ids":[601]}}
+{"at":"2026-12-29T21:27:36.6444881+00:00","kind":"change_started","detail":{"note":"Local training event"}}
+{"at":"2026-12-29T21:29:09.4837705+00:00","kind":"started","detail":{"process":2744}}
+{"at":"2026-12-29T21:29:18.869405+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=2027-03-09","status":200,"ms":24.8019,"ids":[601,602]}}
+{"at":"2026-12-29T21:29:47.521342+00:00","kind":"request","detail":{"path":"/api/records","query":"","status":200,"ms":1.0951,"ids":[601,602,603]}}
+{"at":"2026-12-29T21:29:47.5246027+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=2027-03-07","status":200,"ms":0.4177,"ids":[]}}
+{"at":"2026-12-29T21:29:47.5266183+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=2027-03-11","status":200,"ms":0.3251,"ids":[601,602,603]}}
+{"at":"2026-12-29T21:29:47.5283407+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=bad","status":400,"ms":0.0158}}
+{"at":"2026-12-29T21:29:47.5378222+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=2027-03-09","status":200,"ms":0.4409,"ids":[601,602]}}
+{"at":"2026-12-29T21:37:42.6660989+00:00","kind":"started","detail":{"process":26204}}
+{"at":"2026-12-29T21:37:56.0161188+00:00","kind":"request","detail":{"path":"/api/records","query":"","status":200,"ms":25.1175,"ids":[601,602,603]}}
+{"at":"2026-12-29T21:37:56.0325152+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=2027-03-07","status":200,"ms":3.3235,"ids":[]}}
+{"at":"2026-12-29T21:37:56.0486828+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=2027-03-11","status":200,"ms":0.4662,"ids":[601,602,603]}}
+{"at":"2026-12-29T21:37:56.0509121+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=bad","status":400,"ms":0.0401}}
+{"at":"2026-12-29T21:37:56.0620143+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=2027-03-09","status":200,"ms":0.3349,"ids":[601]}}
+{"at":"2026-12-29T21:41:04.2132207+00:00","kind":"started","detail":{"process":6492}}
+{"at":"2026-12-29T21:41:07.0979661+00:00","kind":"request","detail":{"path":"/api/records","query":"","status":200,"ms":24.1399,"ids":[601,602,603]}}
+{"at":"2026-12-29T21:41:07.1206578+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=2027-03-07","status":200,"ms":4.4322,"ids":[]}}
+{"at":"2026-12-29T21:41:07.1240375+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=2027-03-11","status":200,"ms":0.6144,"ids":[601,602,603]}}
+{"at":"2026-12-29T21:41:07.1268917+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=bad","status":400,"ms":0.0378}}
+{"at":"2026-12-29T21:41:07.1385966+00:00","kind":"request","detail":{"path":"/api/records","query":"?end=2027-03-09","status":200,"ms":0.4659,"ids":[601,602]}}
